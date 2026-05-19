@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   min-width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+.main{
+    width: 50%;
+    height: 60%;
+    padding: 30px;
+    background-color: gray;
+    .header{
+        border-bottom: solid 2px;
+        display: flex;
+        justify-content: space-between;
+        h1{}
+        h2{}
+    }
+    .days{ 
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        padding-top: 15px;
+        text-align: center;
+        .dayname-6{
+            color: brown;
+        }
+     }
+    .date{display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        grid-column-start: 2;
+      border-bottom: solid 2px;
+     padding-top: 15px;
+     padding-bottom: 15px;
+     line-height: 3;
+     text-align: center;
+ }
+}
